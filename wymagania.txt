@@ -1,0 +1,16 @@
+# Wersje jak w Google Colab (googlecolab/backend-info, pip-freeze z 11.12.2026; Python 3.13).
+# Lokalne środowisko do budowy i sprawdzenia notebooka:
+#   uv venv --python 3.13 .venv
+#   uv pip install --python .venv/bin/python -r wymagania.txt
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+shap==0.54.1
+matplotlib==3.10.0
+# tylko do budowy notebooków (w Colab niepotrzebne)
+nbformat==5.11.1
+nbclient
+nbconvert
+ipykernel
