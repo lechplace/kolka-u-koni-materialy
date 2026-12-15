@@ -10,7 +10,7 @@ Materiały do wykładu „Model predykcyjny z pomocą AI od pytania klinicznego 
 | `szablon-preregistracji.md` | wypełniony szablon OSF dla danych wtórnych (wersja robocza) |
 | `abstrakt.md` | przykładowy abstrakt modelu |
 | `uklad-pracy.md` | układ pracy magisterskiej |
-| `wymagania.txt` | wersje bibliotek |
+| `requirements.txt` | wersje bibliotek |
 
 ## Jak uruchomić
 

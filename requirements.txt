@@ -1,7 +1,7 @@
 # Wersje jak w Google Colab (googlecolab/backend-info, pip-freeze z 11.12.2026; Python 3.13).
 # Lokalne środowisko do budowy i sprawdzenia notebooka:
 #   uv venv --python 3.13 .venv
-#   uv pip install --python .venv/bin/python -r wymagania.txt
+#   uv pip install --python .venv/bin/python -r requirements.txt
 numpy==2.4.6
 pandas==2.2.3
 scipy==1.16.3
