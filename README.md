@@ -1,5 +1,7 @@
 # Kolka u koni: materiały z wykładu
 
+[![Uruchom w Binderze](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/lechplace/kolka-u-koni-materialy/HEAD?labpath=kolka-u-koni.ipynb)
+
 Materiały do wykładu „Model predykcyjny z pomocą AI od pytania klinicznego do publikacji
 (przykład: kolka u koni)”, SGGW, 16.12.2026.
 
@@ -10,12 +12,26 @@ Materiały do wykładu „Model predykcyjny z pomocą AI od pytania klinicznego 
 | `szablon-preregistracji.md` | wypełniony szablon OSF dla danych wtórnych (wersja robocza) |
 | `abstrakt.md` | przykładowy abstrakt modelu |
 | `uklad-pracy.md` | układ pracy magisterskiej |
-| `requirements.txt` | wersje bibliotek |
+| `requirements.txt`, `runtime.txt` | wersje bibliotek i Pythona |
 
 ## Jak uruchomić
 
-Otwórz `kolka-u-koni.ipynb` w Google Colab i uruchamiaj komórki po kolei. Dane pobierają się same z UCI.
+**Google Colab.** Otwórz `kolka-u-koni.ipynb` i uruchamiaj komórki po kolei. Dane pobierają się same z UCI.
 Komórki z LLM działają tylko w Colab.
+
+**Binder, bez konta i bez instalacji.** Kliknij przycisk „launch binder” na górze tej strony, poczekaj na notatnik
+i wybierz *Run → Run All Cells*. Binder odtwarza środowisko z plików `requirements.txt` i `runtime.txt`.
+Pięć komórek z LLM pokaże błąd, bo `google.colab` działa tylko w Colab. Pozostałe policzą się do końca.
+Sesja jest tymczasowa: znika po około 10 minutach bez pracy, więc zmieniony notatnik pobierz na dysk.
+
+## Po co zapisane wersje bibliotek
+
+Ten sam kod, te same dane i to samo ziarno losowania, a wynik zależy od wersji bibliotek:
+
+| Środowisko | AUC regresji logistycznej | Wykryte konie, które padły (próg 50%) |
+|---|---|---|
+| wersje z `requirements.txt`, Python 3.13 | 0,80 | 58% |
+| inne wersje (scikit-learn 1.9.0, pandas 3.0.1, numpy 2.2.6), Python 3.11 | 0,81 | 55% |
 
 ## Ważne
 
