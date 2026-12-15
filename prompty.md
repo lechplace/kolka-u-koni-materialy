@@ -1,6 +1,6 @@
 # Prompty z wykładu
 
-Oba działają w notatniku Colab. W nawiasach klamrowych są zmienne, które kod wstawia do promptu.
+Dwa pierwsze działają w notatniku Colab. W nawiasach klamrowych są zmienne, które kod wstawia do promptu.
 
 ## 1. Pytanie o zbiór danych
 
@@ -21,11 +21,16 @@ Odpowiedz krótko, po polsku:
 
 **Jak sprawdzić:** każdą odpowiedź kodem na danych, a nie kolejnym pytaniem do LLM.
 
-## 2. Szkic sekcji „Metody” i „Wyniki”
+## 2. Szkic dwóch rozdziałów w układzie SGGW
 
 ```text
-Napisz po polsku szkic dwóch sekcji pracy magisterskiej: „Metody” i „Wyniki”.
+Napisz po polsku szkic dwóch rozdziałów pracy magisterskiej w układzie SGGW:
+„Materiał i metodyka badań” oraz „Omówienie i dyskusja wyników”.
 Styl artykułu naukowego, zgodnie z wytycznymi TRIPOD+AI. Dodaj odwołania do literatury z DOI.
+
+Cel: {cel pracy}
+Hipoteza: {hipoteza zapisana przed analizą}
+W dyskusji odnieś się do hipotezy i podaj ograniczenia badania.
 
 Dane: {zbiór, liczba przyjęć, koni i zdarzeń, braki}
 Predyktory z badania przy przyjęciu: {lista}
@@ -38,6 +43,18 @@ Wyniki:
 
 **Jak sprawdzić:** porównaj każdą liczbę ze swoją tabelą i otwórz każde DOI. Jeśli DOI nie działa
 albo prowadzi do innej pracy, usuń je.
+
+## 3. Prompty do kodu
+
+W notatniku `kolka-u-koni.ipynb` każda komórka z kodem zaczyna się od komentarza `# Prompt:`.
+To polecenie, które możesz dać agentowi AI, żeby napisał taką komórkę. Dobre polecenie mówi:
+
+- na jakich danych pracować i jak nazywają się zmienne,
+- co policzyć i co pokazać,
+- czego nie robić, np. „nic nie może być dopasowane poza pipeline'em”.
+
+**Jak sprawdzić:** uruchom kod i porównaj wynik z notatnikiem. Agent może napisać komórkę inaczej,
+ale liczba koni, zdarzeń i braków musi się zgadzać.
 
 ## Zasady
 

@@ -7,11 +7,11 @@ Materiały do wykładu „Model predykcyjny z pomocą AI od pytania klinicznego 
 
 | Plik | Co to jest |
 |---|---|
-| `kolka-u-koni.ipynb` | notatnik: dane, pułapki, model, wyciek danych, SHAP, szkic tekstu z LLM |
+| `kolka-u-koni.ipynb` | notatnik: dane, pułapki, model, wyciek danych, SHAP, szkic tekstu z LLM; w każdej komórce z kodem prompt dla agenta AI |
 | `prompty.md` | prompty z wykładu i sposób sprawdzania odpowiedzi |
 | `szablon-preregistracji.md` | wypełniony szablon OSF dla danych wtórnych (wersja robocza) |
 | `abstrakt.md` | przykładowy abstrakt modelu |
-| `uklad-pracy.md` | układ pracy magisterskiej |
+| `uklad-pracy.md` | układ pracy magisterskiej według zasad SGGW, z zasadami użycia AI |
 | `requirements.txt`, `runtime.txt` | wersje bibliotek i Pythona |
 
 ## Jak uruchomić
