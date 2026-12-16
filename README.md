@@ -7,6 +7,7 @@ Materiały do wykładu „Model predykcyjny z pomocą AI od pytania klinicznego 
 
 | Plik | Co to jest |
 |---|---|
+| `prezentacja.pdf`, `prezentacja.pptx` | slajdy z wykładu z linkami do notatników i narzędzi; oba pliki mają tę samą treść |
 | `kolka-u-koni.ipynb` | notatnik: dane, pułapki, model, wyciek danych, SHAP, szkic tekstu z LLM; w każdej komórce z kodem prompt dla agenta AI |
 | `prompty.md` | prompty z wykładu i sposób sprawdzania odpowiedzi |
 | `szablon-preregistracji.md` | wypełniony szablon OSF dla danych wtórnych (wersja robocza) |
@@ -60,7 +61,8 @@ McLeish M, Cecile M. 1989. Horse Colic. UCI Machine Learning Repository. doi:10.
 
 ## Licencja
 
-Kod (notatniki): MIT, plik `LICENSE`. Teksty (`*.md`, `praca-szkic.docx`): CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
+Kod (notatniki): MIT, plik `LICENSE`. Teksty i slajdy (`*.md`, `praca-szkic.docx`, `prezentacja.*`): CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/. Licencja nie obejmuje logo Farmer Planner.
 
 ## Autor
 
