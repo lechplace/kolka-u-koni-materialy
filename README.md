@@ -12,6 +12,9 @@ Materiały do wykładu „Model predykcyjny z pomocą AI od pytania klinicznego 
 | `szablon-preregistracji.md` | wypełniony szablon OSF dla danych wtórnych (wersja robocza) |
 | `abstrakt.md` | przykładowy abstrakt modelu |
 | `uklad-pracy.md` | układ pracy magisterskiej według zasad SGGW, z zasadami użycia AI |
+| `praca-sggw.ipynb` | drugi notatnik: z gotowych wyników i listy literatury składa z LLM szkic pracy magisterskiej w układzie SGGW (plik Word) |
+| `praca-szkic.docx` | przykład takiego szkicu z 17 zaznaczonymi błędami modelu |
+| `wyniki/` | liczby i dwa wykresy, z których korzysta `praca-sggw.ipynb` |
 | `requirements.txt`, `runtime.txt` | wersje bibliotek i Pythona |
 
 ## Jak uruchomić
@@ -23,6 +26,19 @@ Komórki z LLM działają tylko w Colab.
 i wybierz *Run → Run All Cells*. Binder odtwarza środowisko z plików `requirements.txt` i `runtime.txt`.
 Pięć komórek z LLM pokaże błąd, bo `google.colab` działa tylko w Colab. Pozostałe policzą się do końca.
 Sesja jest tymczasowa: znika po około 10 minutach bez pracy, więc zmieniony notatnik pobierz na dysk.
+
+## Szkic pracy magisterskiej z LLM
+
+[Otwórz `praca-sggw.ipynb` w Google Colab](https://colab.research.google.com/github/lechplace/kolka-u-koni-materialy/blob/main/praca-sggw.ipynb)
+i uruchamiaj komórki po kolei. Każdy rozdział ma osobny prompt, a kod sprawdza liczby, cytowania i za mocne słowa.
+Na końcu pobierasz plik Word. Wniosków LLM nie pisze: to zadanie autora.
+
+- **Limit Gemini.** Notatnik wysyła do LLM około 10 długich zapytań, więc może zużyć dużą część limitu na Twoim koncie.
+- **Tylko Colab.** W Binderze komórki z LLM nie działają, więc szkic tam nie powstanie.
+- **Czego nie sprawdzono.** Szkic w tym repozytorium napisał Claude Haiku 4.5. Notatnika z Gemini w Colab jeszcze nie uruchomiono.
+
+`praca-szkic.docx` pokazuje, jak czytać tekst z LLM. To nie jest wzór pracy. Żółte tło oznacza błąd modelu, a czerwony dopisek
+mówi, co jest nie tak. Kontrola w kodzie nie zgłosiła żadnego z tych 17 błędów. Wykryło je dopiero czytanie zdanie po zdaniu.
 
 ## Po co zapisane wersje bibliotek
 
@@ -44,7 +60,7 @@ McLeish M, Cecile M. 1989. Horse Colic. UCI Machine Learning Repository. doi:10.
 
 ## Licencja
 
-Kod (notatnik): MIT, plik `LICENSE`. Teksty (`*.md`): CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
+Kod (notatniki): MIT, plik `LICENSE`. Teksty (`*.md`, `praca-szkic.docx`): CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
 
 ## Autor
 

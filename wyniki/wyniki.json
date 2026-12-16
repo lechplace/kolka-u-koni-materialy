@@ -1,0 +1,90 @@
+{
+  "opis": "Wyniki notatnika kolka-u-koni.ipynb (wykład na SGGW, 16.12.2026). Wyniki pokazowe.",
+  "policzono": "2026-12-13",
+  "ziarno": 20261216,
+  "sha256_danych": "270db486c78796143ffa84b4808118b3d4b96d1bd0f70bf22b3bb0bfca21e547",
+  "python": "3.13.18",
+  "wersje": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "imbalanced-learn": "0.14.2",
+    "shap": "0.54.1",
+    "matplotlib": "3.10.0"
+  },
+  "predyktory": [
+    "hematokryt",
+    "silny ból",
+    "kończyny chłodne",
+    "tętno",
+    "wzdęcie",
+    "białko",
+    "temperatura",
+    "błony śluzowe",
+    "CRT ≥ 3 s",
+    "słaba perystaltyka"
+  ],
+  "liczby": {
+    "wiersze_w_pliku": "300",
+    "wiersze": "299",
+    "konie": "283",
+    "zdarzenia": "121",
+    "zdarzenia_odsetek": "40%",
+    "braki": "19%",
+    "braki_przyjecie": "27%",
+    "kompletne_wiersze": "6",
+    "kompletne_konie": "5",
+    "mlode_konie": "24",
+    "bialko_wartosci": "266",
+    "bialko_powyzej_15": "78",
+    "numery_podwojne": "16",
+    "pary_prawie_identyczne": "14",
+    "pary_padl_padl": "6",
+    "sedzia_widziane_trafnosc": "100%",
+    "sedzia_widziane_auc": "1,00",
+    "sedzia_nowe_trafnosc": "73%",
+    "sedzia_nowe_auc": "0,79",
+    "model_auc": "0,80",
+    "model_auc_grupy_srednia": "0,80",
+    "model_auc_grupy_min": "0,67",
+    "model_auc_grupy_max": "0,89",
+    "model_trafnosc": "73%",
+    "model_wykryte": "58%",
+    "trafnosc_kazdy_przezyje": "60%",
+    "koni_po_smote": "356",
+    "drabina_1_trafnosc": "83%",
+    "drabina_1_auc": "0,90",
+    "drabina_2_trafnosc": "77%",
+    "drabina_2_auc": "0,84",
+    "drabina_3_trafnosc": "77%",
+    "drabina_3_auc": "0,85",
+    "drabina_4_trafnosc": "72%",
+    "drabina_4_auc": "0,79",
+    "publikacja_trafnosc": "86%",
+    "shap_kolejnosc": "hematokryt, silny ból, kończyny chłodne, tętno",
+    "shap_kon_numer": "5290409",
+    "shap_kon_ryzyko": "81%"
+  },
+  "drabina": [
+    [
+      "1. SMOTE i imputacja przed podziałem, ze zmiennymi pooperacyjnymi",
+      "83%",
+      "0,90"
+    ],
+    [
+      "2. SMOTE i imputacja w danych uczących, ze zmiennymi pooperacyjnymi",
+      "77%",
+      "0,84"
+    ],
+    [
+      "3. Bez SMOTE, ze zmiennymi pooperacyjnymi",
+      "77%",
+      "0,85"
+    ],
+    [
+      "4. Bez SMOTE, tylko zmienne z przyjęcia",
+      "72%",
+      "0,79"
+    ]
+  ]
+}
